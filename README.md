@@ -1,5 +1,9 @@
 # Siltwake
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/lyretain/siltwake/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/lyretain/siltwake/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
 An original open-world survey of the inland silt sea. Trim the reed-sail, glide from the dunes, dredge sunken wrecks, race wind-ring trials, rest at campfires, pulse the echo sonar, carry harbor contracts, wake the wind-chimes, and chart every biome on foot or aboard the skiff *Kestrel*.
 
 The game is static files under `game/`. It plays offline in desktop Chrome with keyboard and mouse, and makes no network request.
